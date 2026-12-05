@@ -1,5 +1,6 @@
 import React from 'react';
 import Header from './components/Header';
+import StarField from './components/StarField';
 import Hero from './sections/Hero';
 import About from './sections/About';
 import Projects from './sections/Projects';
@@ -11,6 +12,10 @@ import './App.css';
 function App() {
   return (
     <div className="App">
+      {/* fixed 3D space background behind the whole site */}
+      <StarField />
+      <div className="space-glow" aria-hidden="true" />
+
       <Header />
       <main>
         <Hero />
