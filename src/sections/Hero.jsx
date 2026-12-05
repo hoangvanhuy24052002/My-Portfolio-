@@ -1,25 +1,27 @@
 import React from 'react';
 import '../styles/Hero.css';
+import { profile } from '../data';
 
 function Hero() {
   return (
     <section id="home" className="hero-section">
       <div className="hero-content">
-        <h1>Hi, I'm <span className="highlight">Hoang Van Huy</span></h1>
-        <h2>Frontend Developer</h2>
-        <p>"I specialize in designing and developing high-quality, 
-            responsive, and user-friendly web applications that provide 
-            seamless experiences across all devices. With a strong focus on clean, 
-            efficient code and modern web technologies, I create applications that 
-            are not only visually appealing but also optimized for performance and 
-            accessibility. My expertise includes front-end and back-end development, 
-            ensuring that every project I work on is both functional and aesthetically 
-            engaging. Whether it's enhancing user interactions, improving website speed, 
-            or building scalable applications, my goal is to deliver exceptional digital 
-            solutions tailored to user needs."</p>
+        <p className="hero-eyebrow">Hello, I'm</p>
+        <h1><span className="highlight">{profile.name}</span></h1>
+        <h2>{profile.role} · Spring Boot · REST APIs</h2>
+        <p className="hero-tagline">{profile.tagline}</p>
         <div className="hero-buttons">
-          <a href="#projects" className="btn primary-btn">View My Work</a>
-          <a href="#contact" className="btn secondary-btn">Contact Me</a>
+          <a href="#projects" className="btn primary-btn">View My Projects</a>
+          <a href={profile.resume} className="btn secondary-btn" target="_blank" rel="noopener noreferrer">
+            Download Resume
+          </a>
+        </div>
+        <div className="hero-links">
+          <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span aria-hidden="true">·</span>
+          <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href={`mailto:${profile.email}`}>{profile.email}</a>
         </div>
       </div>
     </section>

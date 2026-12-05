@@ -1,6 +1,8 @@
 import React from 'react';
 import '../styles/About.css';
-import image from '../image/image.png';
+// The file name must match exactly (capital "I"): Linux hosts such as Vercel and GitHub Pages are case-sensitive.
+import image from '../image/Image.png';
+import { profile } from '../data';
 
 function About() {
   return (
@@ -8,32 +10,36 @@ function About() {
       <div className="about-container">
         <div className="about-content">
           <div className="about-image">
-            <img 
-              src={image} 
-              alt="Profile" 
-              className="profile-image" 
-            />
+            <img src={image} alt={`Portrait of ${profile.name}`} className="profile-image" />
           </div>
           <div className="about-text">
-            <h2 className="section-title">About Me</h2>
-            <h3>Who am I?</h3>
+            <h2 className="section-title left">About Me</h2>
             <p>
-              Hello! I'm a passionate <span className="hightlight">Frontend Developer</span> with a strong foundation in <span className="hightlight">HTML, CSS, and JavaScript.</span> 
-              I specialize in building responsive, user-friendly web applications using modern frameworks like React.
+              I'm an entry-level <span className="hightlight">Java Developer</span> who enjoys the backend side of
+              web development: designing clean controller–service–repository layers, modelling data with JPA, and
+              securing applications with Spring Security.
             </p>
             <p>
-              My journey in web development started in 2022, and since then, I've been constantly learning 
-              and improving my skills to stay up-to-date with the latest technologies and best practices.
+              I studied <span className="hightlight">Computer Science and Information Systems</span> at{' '}
+              <span className="hightlight">Douglas College</span> in British Columbia, Canada (2021–2025), with
+              courses in object-oriented programming, data structures and algorithms, databases, software
+              engineering, web development and Android app development.
             </p>
-            <h3>Education & Experience</h3>
             <p>
-              I graduated with a degree in <span className="hightlight">CSIS Degree </span>from <span className="hightlight">Douglas College.</span>
-              I've worked on various projects, from small business websites to complex web applications, 
-              gaining valuable experience along the way.
+              Four years of studying and working in multicultural teams in Canada gave me fluent English and a habit of
+              learning quickly from senior developers. I'm now looking for my first full-time Java role, where I can
+              contribute to real products and keep growing.
             </p>
+            <ul className="about-facts">
+              <li><strong>Based in:</strong> Vietnam</li>
+              <li><strong>Languages:</strong> Vietnamese (native), English (fluent)</li>
+              <li><strong>Currently learning:</strong> JUnit 5, Mockito, Docker</li>
+            </ul>
             <div className="about-buttons">
-              <button className="btn primary-btn">Get In Touch</button>
-              <button className="btn secondary-btn">Download Resume</button>
+              <a href="#contact" className="btn primary-btn">Get In Touch</a>
+              <a href={profile.resume} className="btn secondary-btn" target="_blank" rel="noopener noreferrer">
+                Download Resume
+              </a>
             </div>
           </div>
         </div>
