@@ -27,7 +27,7 @@ function App() {
       <footer className="footer">
         <p>
           © {new Date().getFullYear()} {profile.name} · Built with React and Vite ·{' '}
-          <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href={profile.siteCode} target="_blank" rel="noopener noreferrer">View this site's code</a>
         </p>
       </footer>
     </div>

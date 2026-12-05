@@ -13,6 +13,7 @@ export const profile = {
   github: 'https://github.com/hoangvanhuy24052002',
   linkedin: 'https://www.linkedin.com/in/vhuyh2405',
   resume: '/Hoang_Van_Huy_CV.pdf',
+  siteCode: 'https://github.com/hoangvanhuy24052002/My-Portfolio-',
 };
 
 export const projects = [
@@ -29,13 +30,14 @@ export const projects = [
     accent: 'java',
   },
   {
-    title: 'E-Commerce Website',
-    badge: 'In progress',
+    title: 'ShopHub E-Commerce Store',
+    badge: 'Full-stack project',
     description:
-      'Full-stack MERN store. The user account REST API is done: registration, JWT-based login and admin-only routes protected by middleware, with Redux Toolkit managing login state on the React front end.',
-    contribution: 'Next: product catalogue, shopping cart and order checkout.',
-    technologies: ['React', 'Redux Toolkit', 'Node.js', 'Express', 'MongoDB', 'JWT'],
-    codeLink: null,
+      'Full-stack MERN store with product search, category filters, reviews, a persistent cart, a 3-step checkout with PayPal sandbox payments, and order history.',
+    contribution:
+      'Secured with JWT authentication, bcrypt password hashing and admin-only routes. Prices are recalculated on the server, and an admin dashboard manages products, orders and users.',
+    technologies: ['React', 'Redux Toolkit', 'Node.js', 'Express', 'MongoDB', 'JWT', 'PayPal'],
+    codeLink: 'https://github.com/hoangvanhuy24052002/E-commerce-Project',
     liveLink: null,
     accent: 'web',
   },
