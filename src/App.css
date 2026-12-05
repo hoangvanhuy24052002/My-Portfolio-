@@ -2,7 +2,11 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -16,16 +20,17 @@ body {
 }
 
 section {
-  padding: 80px 5%;
+  padding: 100px 5% 80px;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  scroll-margin-top: 0;
 }
 
 .section-title {
   font-size: 2.5rem;
-  margin-bottom: 2rem;
+  margin-bottom: 2.5rem;
   text-align: center;
   position: relative;
 }
@@ -41,8 +46,28 @@ section {
   background-color: #0070f3;
 }
 
+.footer {
+  text-align: center;
+  padding: 24px 5%;
+  background-color: #1f2937;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: #93c5fd;
+}
+
+.footer a:hover {
+  color: #ffffff;
+}
+
 @media (max-width: 768px) {
   .section-title {
     font-size: 2rem;
+  }
+
+  section {
+    min-height: auto;
   }
 }

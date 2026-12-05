@@ -5,6 +5,7 @@ import About from './sections/About';
 import Projects from './sections/Projects';
 import Skills from './sections/Skills';
 import Contact from './sections/Contact';
+import { profile } from './data';
 import './App.css';
 
 function App() {
@@ -18,6 +19,12 @@ function App() {
         <Skills />
         <Contact />
       </main>
+      <footer className="footer">
+        <p>
+          © {new Date().getFullYear()} {profile.name} · Built with React and Vite ·{' '}
+          <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
+      </footer>
     </div>
   );
 }

@@ -1,51 +1,57 @@
 import React, { useState, useEffect } from 'react';
 import '../styles/Header.css';
+import { profile } from '../data';
+
+const links = [
+  { href: '#home', label: 'Home' },
+  { href: '#about', label: 'About' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#skills', label: 'Skills' },
+  { href: '#contact', label: 'Contact' },
+];
 
 function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
-  // Handle scroll effect for header
   useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY > 50) {
-        setScrolled(true);
-      } else {
-        setScrolled(false);
-      }
-    };
-
+    const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener('scroll', handleScroll);
-    
-    // Clean up
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
+    return () => window.removeEventListener('scroll', handleScroll);
   }, []);
-
-  const toggleMenu = () => {
-    setIsMenuOpen(!isMenuOpen);
-  };
 
   return (
     <header className={`header ${scrolled ? 'scrolled' : ''}`}>
-      <div className="logo">My Portfolio</div>
-      
-      <div className="mobile-menu-icon" onClick={toggleMenu}>
+      <a href="#home" className="logo">
+        {profile.name}<span className="logo-dot">.</span>
+      </a>
+
+      <button
+        type="button"
+        className="mobile-menu-icon"
+        aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+        aria-expanded={isMenuOpen}
+        onClick={() => setIsMenuOpen(!isMenuOpen)}
+      >
         <div className={`menu-icon ${isMenuOpen ? 'open' : ''}`}>
           <span></span>
           <span></span>
           <span></span>
         </div>
-      </div>
-      
+      </button>
+
       <nav className={`navbar ${isMenuOpen ? 'active' : ''}`}>
         <ul>
-          <li><a href="#home" onClick={() => setIsMenuOpen(false)}>Home</a></li>
-          <li><a href="#about" onClick={() => setIsMenuOpen(false)}>About</a></li>
-          <li><a href="#projects" onClick={() => setIsMenuOpen(false)}>Projects</a></li>
-          <li><a href="#skills" onClick={() => setIsMenuOpen(false)}>Skills</a></li>
-          <li><a href="#contact" onClick={() => setIsMenuOpen(false)}>Contact</a></li>
+          {links.map((link) => (
+            <li key={link.href}>
+              <a href={link.href} onClick={() => setIsMenuOpen(false)}>{link.label}</a>
+            </li>
+          ))}
+          <li>
+            <a href={profile.resume} className="nav-resume" target="_blank" rel="noopener noreferrer">
+              Resume
+            </a>
+          </li>
         </ul>
       </nav>
     </header>

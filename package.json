@@ -1,8 +1,10 @@
 {
   "name": "my-portfolio",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "description": "Personal portfolio of Hoang Van Huy, entry-level Java developer. Built with React and Vite.",
+  "author": "Hoang Van Huy",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -23,9 +25,5 @@
     "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^15.15.0",
     "vite": "^6.2.0"
-  },
-  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
-  "main": "eslint.config.js",
-  "author": "",
-  "license": "ISC"
+  }
 }
