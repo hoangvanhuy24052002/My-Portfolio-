@@ -1,7 +1,7 @@
 import React from 'react';
 import '../styles/About.css';
-// The file name must match exactly (capital "I"): Linux hosts such as Vercel and GitHub Pages are case-sensitive.
-import image from '../image/Image.png';
+// File names are case-sensitive on Linux hosts such as Vercel and GitHub Pages, so keep this exactly as the file is named.
+import image from '../image/profile.jpg';
 import { profile } from '../data';
 
 function About() {
