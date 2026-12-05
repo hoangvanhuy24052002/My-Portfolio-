@@ -1,21 +1,27 @@
 .hero-section {
+  position: relative;
   min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(180deg, #f4f8ff 0%, #f9f9f9 100%);
+  overflow: hidden;
+  background: transparent;
   padding: 0 5%;
   text-align: center;
+  color: #e2e8f0;
 }
 
 .hero-content {
+  position: relative;
+  z-index: 1;
   max-width: 800px;
+  will-change: transform, opacity;
 }
 
 .hero-eyebrow {
   font-size: 1.1rem;
   font-weight: 500;
-  color: #0070f3;
+  color: #7cb8ff;
   margin-bottom: 0.5rem;
 }
 
@@ -23,25 +29,28 @@
   font-size: 3.5rem;
   line-height: 1.15;
   margin-bottom: 1rem;
-  color: #333;
+  color: #ffffff;
 }
 
 .hero-content h2 {
   font-size: 1.6rem;
   font-weight: 500;
   margin-bottom: 1.5rem;
-  color: #555;
+  color: #cbd5e1;
 }
 
 .hero-tagline {
   font-size: 1.15rem;
   max-width: 640px;
   margin: 0 auto 2rem;
-  color: #666;
+  color: #a7b4c8;
 }
 
-.highlight {
-  color: #0070f3;
+.hero-section .highlight {
+  background: linear-gradient(90deg, #4da3ff, #a78bfa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .hero-buttons {
@@ -56,15 +65,46 @@
   flex-wrap: wrap;
   gap: 0.75rem;
   justify-content: center;
-  color: #999;
+  color: #64748b;
 }
 
 .hero-links a {
-  color: #555;
+  color: #cbd5e1;
 }
 
 .hero-links a:hover {
-  color: #0070f3;
+  color: #7cb8ff;
+}
+
+/* animated mouse icon telling visitors to scroll */
+.scroll-hint {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  width: 26px;
+  height: 42px;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 14px;
+}
+
+.scroll-hint span {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  width: 4px;
+  height: 8px;
+  margin-left: -2px;
+  border-radius: 2px;
+  background-color: #ffffff;
+  animation: scroll-hint 1.6s ease-in-out infinite;
+}
+
+@keyframes scroll-hint {
+  0% { opacity: 0; transform: translateY(0); }
+  40% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(14px); }
 }
 
 /* Shared button styles (used across all sections) */
@@ -93,13 +133,13 @@
 
 .secondary-btn {
   background-color: transparent;
-  color: #0070f3;
-  border: 2px solid #0070f3;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.7);
 }
 
 .secondary-btn:hover {
-  background-color: rgba(0, 112, 243, 0.1);
-  color: #0070f3;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
 }
 
 @media (max-width: 768px) {
@@ -116,5 +156,11 @@
     width: 100%;
     max-width: 300px;
     margin: 0 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-hint span {
+    animation: none;
   }
 }

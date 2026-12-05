@@ -1,5 +1,5 @@
 .projects-section {
-  background-color: #f9f9f9;
+  background: transparent;
 }
 
 .projects-grid {
@@ -14,16 +14,17 @@
 .project-card {
   display: flex;
   flex-direction: column;
-  background-color: white;
-  border-radius: 8px;
+  background-color: var(--glass-strong);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .project-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 14px 40px rgba(77, 163, 255, 0.25);
 }
 
 .project-banner {
@@ -69,14 +70,14 @@
 }
 
 .project-info p {
-  color: #666;
+  color: var(--text-muted);
   margin-bottom: 12px;
 }
 
 .project-info p.project-contribution {
-  color: #444;
+  color: var(--text);
   font-size: 0.95rem;
-  border-left: 3px solid #0070f3;
+  border-left: 3px solid #4da3ff;
   padding-left: 10px;
 }
 
@@ -88,8 +89,8 @@
 }
 
 .tech-tag {
-  background-color: #e1f5fe;
-  color: #0277bd;
+  background-color: var(--accent-soft);
+  color: #9ccaff;
   padding: 5px 10px;
   border-radius: 4px;
   font-size: 0.8rem;
@@ -108,14 +109,14 @@
 
 .project-note {
   font-size: 0.9rem;
-  color: #888;
+  color: #8391a7;
   font-style: italic;
 }
 
 .projects-more {
   text-align: center;
   margin-top: 2.5rem;
-  color: #666;
+  color: var(--text-muted);
 }
 
 @media (max-width: 768px) {
