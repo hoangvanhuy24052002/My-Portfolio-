@@ -33,7 +33,7 @@ function About() {
             <ul className="about-facts">
               <li><strong>Based in:</strong> Vietnam</li>
               <li><strong>Languages:</strong> Vietnamese (native), English (fluent)</li>
-              <li><strong>Currently learning:</strong> JUnit 5, Mockito, Docker</li>
+              <li><strong>Currently learning:</strong> cloud deployment and PostgreSQL in production</li>
             </ul>
             <div className="about-buttons">
               <a href="#contact" className="btn primary-btn">Get In Touch</a>

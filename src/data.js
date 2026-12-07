@@ -26,6 +26,18 @@ export const projects = [
       'I built the user profile pages, the transaction pages for bank and credit card accounts, loan transactions end to end, and the admin dashboard actions.',
     technologies: ['Java 17', 'Spring Boot 3', 'Spring Security', 'Spring Data JPA', 'Thymeleaf', 'H2'],
     codeLink: 'https://github.com/hoangvanhuy24052002/spring-boot-banking-app',
+    liveLink: 'https://sb-banking-app-tau.vercel.app',
+    accent: 'java',
+  },
+  {
+    title: 'Job Application Tracker API',
+    badge: 'Featured · Backend project',
+    description:
+      'REST API for tracking job applications and interview notes. Users sign up and log in with JWT, then create, filter and page through their own applications. Every query is scoped to the logged-in user, so other users\u2019 data returns 404.',
+    contribution:
+      'PostgreSQL schema managed with Flyway, request validation with clear error responses, and Swagger docs. Tested with JUnit 5, Mockito and MockMvc against real PostgreSQL via Testcontainers, with CI on GitHub Actions and a Docker image.',
+    technologies: ['Java 21', 'Spring Boot 3', 'Spring Security', 'JWT', 'PostgreSQL', 'Flyway', 'Docker', 'Testcontainers'],
+    codeLink: 'https://github.com/hoangvanhuy24052002/Job-tracker',
     liveLink: null,
     accent: 'java',
   },
@@ -57,7 +69,7 @@ export const projects = [
 export const skillGroups = [
   {
     category: 'Backend',
-    skills: ['Java', 'Spring Boot', 'Spring MVC', 'Spring Security', 'Spring Data JPA / Hibernate', 'REST APIs', 'Maven', 'Node.js', 'Express'],
+    skills: ['Java', 'Spring Boot', 'Spring MVC', 'Spring Security', 'JWT', 'Spring Data JPA / Hibernate', 'Flyway', 'REST APIs', 'Maven', 'Node.js', 'Express'],
   },
   {
     category: 'Frontend & Mobile',
@@ -69,8 +81,8 @@ export const skillGroups = [
   },
   {
     category: 'Tools & Practices',
-    skills: ['Git & GitHub', 'IntelliJ IDEA', 'VS Code', 'Agile / Scrum'],
+    skills: ['Git & GitHub', 'GitHub Actions', 'Docker', 'JUnit 5', 'Mockito', 'Testcontainers', 'Swagger / OpenAPI', 'IntelliJ IDEA', 'VS Code', 'Agile / Scrum'],
   },
 ];
 
-export const learning = ['JUnit 5', 'Mockito', 'Docker', 'PostgreSQL in production'];
+export const learning = ['Cloud deployment (Vercel, Render)', 'PostgreSQL in production'];
