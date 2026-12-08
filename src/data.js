@@ -30,15 +30,15 @@ export const projects = [
     accent: 'java',
   },
   {
-    title: 'Job Application Tracker API',
-    badge: 'Featured · Backend project',
+    title: 'Job Application Tracker',
+    badge: 'Featured · Full-stack project',
     description:
-      'REST API for tracking job applications and interview notes. Users sign up and log in with JWT, then create, filter and page through their own applications. Every query is scoped to the logged-in user, so other users\u2019 data returns 404.',
+      'Web app for keeping a job hunt in one place: a drag-and-drop board by hiring stage, interview notes, search, and a summary with your interview rate. Live on Vercel with a Neon PostgreSQL database.',
     contribution:
-      'PostgreSQL schema managed with Flyway, request validation with clear error responses, and Swagger docs. Tested with JUnit 5, Mockito and MockMvc against real PostgreSQL via Testcontainers, with CI on GitHub Actions and a Docker image.',
-    technologies: ['Java 21', 'Spring Boot 3', 'Spring Security', 'JWT', 'PostgreSQL', 'Flyway', 'Docker', 'Testcontainers'],
+      'Spring Boot REST API secured with BCrypt and expiring JWTs, with every query scoped to the logged-in user. Flyway migrations, per-field validation errors and Swagger docs. Tested with JUnit 5, Mockito and Testcontainers, with CI on GitHub Actions and a Docker image.',
+    technologies: ['Java 21', 'Spring Boot 3', 'Spring Security', 'JWT', 'PostgreSQL', 'Flyway', 'JavaScript', 'Docker', 'Testcontainers'],
     codeLink: 'https://github.com/hoangvanhuy24052002/Job-tracker',
-    liveLink: null,
+    liveLink: 'https://jobtracker-free.vercel.app',
     accent: 'java',
   },
   {
