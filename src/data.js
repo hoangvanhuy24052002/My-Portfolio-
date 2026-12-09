@@ -42,6 +42,18 @@ export const projects = [
     accent: 'java',
   },
   {
+    title: 'Cinema Booking System',
+    badge: 'Featured · Concurrency & testing',
+    description:
+      'Movie-ticket web app: browse a week of showtimes, pick seats on a live seat map, reserve and cancel. Admins schedule showtimes and manage every booking. Two people can never get the same seat, even when they click at the same moment.',
+    contribution:
+      'Seat reservations lock the seat rows in PostgreSQL (SELECT … FOR UPDATE, always in the same order, so overlapping requests queue up without deadlocks). A Postgres exclusion constraint blocks overlapping showtimes in a hall. A Testcontainers test sends 20 parallel requests for one seat and checks exactly one wins; with the lock removed, all 20 do. JWT with USER/ADMIN roles, Flyway, Docker and GitHub Actions.',
+    technologies: ['Java 21', 'Spring Boot 3', 'Spring Data JPA', 'PostgreSQL', 'Transactions & locking', 'JWT', 'JUnit 5', 'Mockito', 'Testcontainers', 'Docker'],
+    codeLink: 'https://github.com/hoangvanhuy24052002/Booking-system',
+    liveLink: null,
+    accent: 'java',
+  },
+  {
     title: 'ShopHub E-Commerce Store',
     badge: 'Full-stack project',
     description:
@@ -69,7 +81,7 @@ export const projects = [
 export const skillGroups = [
   {
     category: 'Backend',
-    skills: ['Java', 'Spring Boot', 'Spring MVC', 'Spring Security', 'JWT', 'Spring Data JPA / Hibernate', 'Flyway', 'REST APIs', 'Maven', 'Node.js', 'Express'],
+    skills: ['Java', 'Spring Boot', 'Spring MVC', 'Spring Security', 'JWT', 'Spring Data JPA / Hibernate', 'Transactions & locking', 'Flyway', 'REST APIs', 'Maven', 'Node.js', 'Express'],
   },
   {
     category: 'Frontend & Mobile',
