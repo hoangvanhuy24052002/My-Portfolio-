@@ -50,7 +50,7 @@ export const projects = [
       'Seat reservations lock the seat rows in PostgreSQL (SELECT … FOR UPDATE, always in the same order, so overlapping requests queue up without deadlocks). A Postgres exclusion constraint blocks overlapping showtimes in a hall. A Testcontainers test sends 20 parallel requests for one seat and checks exactly one wins; with the lock removed, all 20 do. JWT with USER/ADMIN roles, Flyway, Docker and GitHub Actions.',
     technologies: ['Java 21', 'Spring Boot 3', 'Spring Data JPA', 'PostgreSQL', 'Transactions & locking', 'JWT', 'JUnit 5', 'Mockito', 'Testcontainers', 'Docker'],
     codeLink: 'https://github.com/hoangvanhuy24052002/Booking-system',
-    liveLink: null,
+    liveLink: 'https://marquee-booking.vercel.app',
     accent: 'java',
   },
   {
