@@ -54,6 +54,18 @@ export const projects = [
     accent: 'java',
   },
   {
+    title: 'Sit&Chill Café Ordering App',
+    badge: 'Featured · Full-stack + mobile',
+    description:
+      'Order-ahead pickup for a Vietnamese café in Burnaby, BC: a 33-item menu with sizes and options, cart, checkout, live order status with pickup numbers, and a staff board for the baristas. A website plus an iOS/Android app, in English, French and Vietnamese, with a dark "Night Chill" mode.',
+    contribution:
+      'Prices and BC taxes (GST/PST) are calculated on the server, never trusted from the browser. Supabase PostgreSQL with row-level security on every table, Stripe payments in test mode, daily pickup numbers in Pacific time, and WCAG AA colour contrast checked by tests. One monorepo shared by the Next.js site and the Expo app, tested with Vitest, pgTAP and Playwright.',
+    technologies: ['TypeScript', 'Next.js', 'React', 'React Native (Expo)', 'Supabase', 'PostgreSQL', 'Stripe', 'Tailwind CSS', 'Vitest', 'Playwright'],
+    codeLink: null,
+    liveLink: 'https://sit-and-chill.vercel.app',
+    accent: 'web',
+  },
+  {
     title: 'ShopHub E-Commerce Store',
     badge: 'Full-stack project',
     description:
