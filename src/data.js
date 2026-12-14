@@ -93,19 +93,19 @@ export const projects = [
 export const skillGroups = [
   {
     category: 'Backend',
-    skills: ['Java', 'Spring Boot', 'Spring MVC', 'Spring Security', 'JWT', 'Spring Data JPA / Hibernate', 'Transactions & locking', 'Flyway', 'REST APIs', 'Maven', 'Node.js', 'Express'],
+    skills: ['Java', 'Spring Boot', 'Spring MVC', 'Spring Security', 'JWT', 'Spring Data JPA / Hibernate', 'Transactions & locking', 'Flyway', 'REST APIs', 'Maven', 'Node.js', 'Express', 'Stripe payments'],
   },
   {
     category: 'Frontend & Mobile',
-    skills: ['React', 'Redux', 'JavaScript', 'HTML5', 'CSS3', 'Thymeleaf', 'Bootstrap', 'Android (Android Studio)'],
+    skills: ['React', 'Next.js', 'TypeScript', 'React Native (Expo)', 'Redux', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'Thymeleaf', 'Bootstrap', 'Android (Android Studio)'],
   },
   {
     category: 'Databases',
-    skills: ['PostgreSQL', 'MySQL', 'H2', 'MongoDB', 'SQLite'],
+    skills: ['PostgreSQL', 'Supabase', 'MySQL', 'H2', 'MongoDB', 'SQLite'],
   },
   {
     category: 'Tools & Practices',
-    skills: ['Git & GitHub', 'GitHub Actions', 'Docker', 'JUnit 5', 'Mockito', 'Testcontainers', 'Swagger / OpenAPI', 'IntelliJ IDEA', 'VS Code', 'Agile / Scrum'],
+    skills: ['Git & GitHub', 'GitHub Actions', 'Docker', 'JUnit 5', 'Mockito', 'Testcontainers', 'Vitest', 'Playwright', 'Accessibility (WCAG)', 'Swagger / OpenAPI', 'IntelliJ IDEA', 'VS Code', 'Agile / Scrum'],
   },
 ];
 
